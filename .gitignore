@@ -1,0 +1,7 @@
+# Laravel
+/UserMangment/vendor/
+/UserMangment/.env
+
+# Angular
+/myapp/node_modules/
+/myapp/dist/

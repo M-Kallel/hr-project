@@ -1,0 +1,21 @@
+<div class="All" mat-subheader>All Motivations</div>
+<form #f="ngForm" class="d-none d-md-flex ms-4">
+  <input class="form-control border-0" [(ngModel)]="searchMotivation" type="search" (input)="search()"
+    name="searchMotivation" placeholder="Search">
+</form>
+<table id="myTable" class="text-center">
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Title</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style="text-align: center;" *ngFor="let motivation of Array; let i = index">
+      <td>{{ motivation.id }}</td>
+      <td>{{ motivation.Titre }}</td>
+      <td >{{ motivation.Description }}</td>
+    </tr>
+  </tbody>
+</table>
